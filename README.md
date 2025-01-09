@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🎓 My PolyU COMP Journey
+# 🎓 My PolyU COMP Subjects
 ### Personal Coursework & Notes from My Studies at PolyU
 
 [![Academic](https://img.shields.io/badge/Status-Personal_Archive-blue.svg)](https://github.com/tonyyuqi/PolyU_COMP_Subjects)
