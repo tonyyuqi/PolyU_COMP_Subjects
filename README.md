@@ -53,7 +53,7 @@ I'm sharing my work under these conditions:
 
 ## 📬 Questions?
 
-If you need the source files for any materials or discovered any errors, please [open an issue](https://github.com/tonyyuqi/PolyU_COMP_Subjects/issues).
+If you need the source files for any materials or discovered any errors, please [open an issue](https://github.com/tonyyuqi/PolyU_COMP_Subjects/issues) or shoot me an email at contact@wangyq.me :)
 
 <div align="center">
 
